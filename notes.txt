@@ -1,0 +1,36 @@
+ PseudoClass
+------------
+
+selector type/concept used to style a specific states of element
+
+selector:Pseudoclass{
+    property:value;
+}
+
+hover,active,link,visited,link[link's Pseudoclasses] etc
+
+
+
+ PseudoElement:
+---------------
+ selector type/concept used to style a specific part of the element
+
+ selector:PseudoElement{
+    property:value;
+ }
+
+ first-line,last-line etc
+
+
+
+
+GIT
+------
+* Git is a popular version control system
+
+* It was created by Linus Torvalds in 2005, and has been maintained by JUNIO HAMANO
+                                                                    
+*git is a software
+*github is a cloud based service
+*github is a version control system
+*using teamwork
